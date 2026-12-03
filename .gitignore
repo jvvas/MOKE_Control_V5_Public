@@ -1,0 +1,43 @@
+# Python and test caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and local configuration
+.venv/
+.venv*/
+venv/
+.env
+config/frontend*_state.json
+config/local.*
+PYTHON_PATH_V5.txt
+
+# Jupyter and editors
+.ipynb_checkpoints/
+.DS_Store
+._*
+.vscode/
+.idea/
+
+# Measurements, generated calibration, and processing results
+output/
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+input/phi_calibration_auto.csv
+input/phi_calibration_auto.model.json
+
+# Builds, runtimes, and temporary files
+build/
+dist/
+runtime/
+offline/
+tmp/
+*.exe
+*.msix
+*.zip
+*.sha256

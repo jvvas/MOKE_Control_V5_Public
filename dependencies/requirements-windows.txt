@@ -1,0 +1,4 @@
+-r requirements-common.txt
+
+# Required by the Anfatec LockIn_IOCTL interface.
+pywin32

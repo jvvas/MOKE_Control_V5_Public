@@ -1,0 +1,2 @@
+-r ../../dependencies/requirements-common.txt
+pyinstaller>=6.11,<7

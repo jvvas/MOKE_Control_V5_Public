@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "power_supply": {
+    "maximum_current_A": 5.0,
+    "maximum_voltage_V": 30.0
+  },
+  "relay_interlock": {
+    "zero_current_tolerance_A": 0.004,
+    "delay_before_relay_switch_s": 0.5,
+    "delay_after_relay_switch_s": 0.5,
+    "sample_interval_s": 0.05,
+    "required_consecutive_samples": 3,
+    "verification_timeout_s": 2.0
+  },
+  "rotation_stage": {
+    "signal_check_step_delay_ms": 30.0,
+    "alignment_step_delay_ms": 5.0
+  },
+  "sweep": {
+    "minimum_points_per_loop": 5,
+    "defaults": {
+      "starting_current_A": 0.0,
+      "maximum_current_A": 0.2,
+      "minimum_current_A": -0.2,
+      "loops": 5,
+      "points_per_loop": 51,
+      "dwell_s": 2.0
+    }
+  }
+}

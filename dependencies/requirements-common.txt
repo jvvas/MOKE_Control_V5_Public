@@ -1,0 +1,6 @@
+# Cross-platform host dependencies
+pyserial>=3.5
+pyvisa
+pyvisa-py
+pyusb
+h5py>=3.10
